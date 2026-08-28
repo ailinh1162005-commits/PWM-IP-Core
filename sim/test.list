@@ -1,0 +1,1 @@
+REGRESSION_LIST = TCR_write_read TDRA_write_read TDRB_write_read count_up counter_reset_TDRA counter_pause pwm_duty_0 pwm_duty_100 pwm pwm_mode_disabled pwm_timer_disabled irq_ovf_enabled irq_cmpb_enabled ovf_flag_no_irq cmpb_flag_no_irq clk_div_2 clk_div_4 clk_div_8 clk_div_16 boundary_tdra_0 boundary_tdra_1 test_coverage_holes

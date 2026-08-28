@@ -1,0 +1,17 @@
+Coverage Report Summary Data by file
+
+File: ../rtl/pwm_ip_core.v
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           71        71         0     100.0
+    Branches                        60        60         0     100.0
+    FEC Condition Terms             35        35         0     100.0
+    FEC Expression Terms             6         6         0     100.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+    Toggle Bins                    154       150         4      97.4
+
+
+Total Coverage By File (code coverage only, filtered view): 99.4%
+
